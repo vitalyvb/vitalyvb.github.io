@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stargate: incoming wormhole</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="A stargate dials, opens with a splash, and a picture appears in it"></canvas>
+
+  <div class="readout">
+    <div class="readout__pips" id="pips" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="readout__status" id="status" role="status">Stand by</div>
+    <button class="readout__replay" id="replay" type="button">Replay</button>
+  </div>
+
+  <p class="unsupported-note">This scene needs WebGL2, which this browser does not provide.</p>
+
+  <script src="js/util.js"></script>
+  <script src="js/geometry.js"></script>
+  <script src="js/shaders.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
